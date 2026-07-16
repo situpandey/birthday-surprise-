@@ -1,7 +1,1 @@
-body{margin:0;font-family:Arial,sans-serif;display:flex;justify-content:center;align-items:center;height:100vh;overflow:hidden;background:linear-gradient(135deg,#6a11cb,#2575fc);color:#fff}
-.card{background:rgba(255,255,255,.12);padding:30px;border-radius:20px;text-align:center;backdrop-filter:blur(10px)}
-button{padding:12px 25px;border:none;border-radius:30px;font-size:18px;cursor:pointer}
-.balloon{position:absolute;bottom:-120px;width:60px;height:80px;border-radius:50%;animation:up linear infinite}
-.balloon:after{content:'';position:absolute;left:29px;top:80px;width:2px;height:70px;background:#fff}
-@keyframes up{to{transform:translateY(-120vh)}}
-.hidden{display:none}
+body{margin:0;height:100vh;display:flex;justify-content:center;align-items:center;overflow:hidden;background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);font-family:Arial;color:#fff}.overlay{background:rgba(255,255,255,.12);padding:30px;border-radius:20px;text-align:center;border-radius:20px}button{padding:14px 28px;border:none;border-radius:40px;font-size:18px;cursor:pointer}span{color:#ffd54f}.balloon{position:absolute;bottom:-120px;width:60px;height:80px;border-radius:50%;animation:up linear infinite}.balloon:after{content:'';position:absolute;left:29px;top:80px;width:2px;height:70px;background:#fff}@keyframes up{to{transform:translateY(-120vh)}}
